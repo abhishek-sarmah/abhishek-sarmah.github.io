@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Abhishek Sarmah — Reservoir Engineer</title>
+  <meta name="description" content="Abhishek Sarmah — Reservoir Engineer (CO₂ EOR), data-driven optimization, pattern analytics, and reservoir engineering." />
+  <style>
+    :root{
+      --bg:#0b1220;
+      --card:#0f1a2e;
+      --text:#e7eefc;
+      --muted:#b7c4e3;
+      --line:rgba(231,238,252,.12);
+      --accent:#6ee7ff;
+      --accent2:#a78bfa;
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius: 18px;
+      --max: 1040px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;height:100%;background:radial-gradient(1200px 800px at 10% 0%, rgba(110,231,255,.15), transparent 60%),
+                                radial-gradient(1100px 700px at 90% 10%, rgba(167,139,250,.18), transparent 60%),
+                                var(--bg);
+             color:var(--text);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:var(--max);margin:0 auto;padding:28px 18px 80px}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:14px;position:sticky;top:0;z-index:9;
+         background:linear-gradient(to bottom, rgba(11,18,32,.92), rgba(11,18,32,.55));
+         backdrop-filter: blur(10px); border-bottom:1px solid var(--line); padding:14px 0}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.2px}
+    .dot{width:10px;height:10px;border-radius:999px;background:linear-gradient(135deg,var(--accent),var(--accent2));box-shadow:0 0 25px rgba(110,231,255,.35)}
+    .links{display:flex;gap:14px;flex-wrap:wrap;justify-content:flex-end}
+    .links a{color:var(--muted);padding:8px 10px;border-radius:999px;border:1px solid transparent}
+    .links a:hover{color:var(--text);border-color:var(--line);background:rgba(255,255,255,.03)}
+    .hero{display:grid;grid-template-columns:1.3fr .7fr;gap:18px;margin-top:18px}
+    @media (max-width: 880px){ .hero{grid-template-columns:1fr} .nav{position:relative} }
+    .card{background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.02));
+          border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow)}
+    .heroMain{padding:26px}
+    h1{margin:0 0 10px;font-size:42px;line-height:1.1}
+    .sub{color:var(--muted);font-size:16px;margin:0 0 18px}
+    .chips{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0 22px}
+    .chip{padding:8px 10px;border-radius:999px;border:1px solid var(--line);
+          background:rgba(255,255,255,.03);color:var(--muted);font-size:13px}
+    .cta{display:flex;gap:10px;flex-wrap:wrap}
+    .btn{padding:10px 12px;border-radius:12px;border:1px solid var(--line);
+         background:rgba(255,255,255,.04); color:var(--text); font-weight:600}
+    .btn:hover{border-color:rgba(110,231,255,.35); background:rgba(110,231,255,.08)}
+    .btn.primary{border-color:rgba(110,231,255,.35); background:linear-gradient(135deg, rgba(110,231,255,.18), rgba(167,139,250,.14));}
+    .side{padding:18px}
+    .miniTitle{font-weight:700;margin:0 0 10px}
+    .mini{color:var(--muted);margin:0 0 14px}
+    .list{display:grid;gap:10px}
+    .item{padding:12px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.02)}
+    .item b{display:block;margin-bottom:2px}
+    .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:14px;margin-top:16px}
+    .span6{grid-column:span 6}
+    .span4{grid-column:span 4}
+    .span12{grid-column:span 12}
+    @media (max-width: 900px){ .span6,.span4{grid-column:span 12} }
+    .section{padding:18px}
+    .section h2{margin:0 0 8px;font-size:20px}
+    .section p{margin:0 0 10px;color:var(--muted)}
+    .kpi{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+    .k{padding:10px 12px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.02)}
+    .k .n{font-weight:800;font-size:18px}
+    .k .l{color:var(--muted);font-size:12px}
+    .proj{display:grid;gap:10px;margin-top:10px}
+    .proj .p{padding:14px;border-radius:14px;border:1px solid var(--line);background:rgba(255,255,255,.02)}
+    .proj .p .top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+    .tag{font-size:12px;color:var(--muted);border:1px solid var(--line);padding:4px 8px;border-radius:999px}
+    .muted{color:var(--muted)}
+    .footer{margin-top:26px;color:var(--muted);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+    .mono{font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;}
+    .hr{height:1px;background:var(--line);margin:10px 0 0}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <div class="brand">
+        <span class="dot"></span>
+        <a href="#top">Abhishek Sarmah</a>
+      </div>
+      <div class="links">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#projects">Projects</a>
+        <a href="#publications">Publications</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+
+    <div id="top" class="hero">
+      <div class="card heroMain">
+        <h1>Reservoir Engineer focused on CO₂ EOR + pattern optimization.</h1>
+        <p class="sub">
+          I build data-driven workflows that turn messy field data into actionable decisions — from injection strategy and pattern reconfiguration
+          to analytics/ML tooling that scales.
+        </p>
+
+        <div class="chips">
+          <span class="chip">CO₂ EOR • Waterflood • Pattern design</span>
+          <span class="chip">Python • ML • Analytics</span>
+          <span class="chip">Uncertainty • Optimization</span>
+          <span class="chip">Houston, TX</span>
+        </div>
+
+        <div class="cta">
+          <a class="btn primary" href="#projects">View projects</a>
+          <a class="btn" href="#contact">Contact</a>
+          <!-- Replace with your actual links -->
+          <a class="btn" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+          <a class="btn" href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="btn" href="#" onclick="alert('Add your resume PDF link here.'); return false;">Resume</a>
+        </div>
+      </div>
+
+      <div class="card side">
+        <p class="miniTitle">Now</p>
+        <p class="mini">
+          Reservoir Engineer at <b>Kinder Morgan</b> (CO₂ Business Unit). Interests: CO₂ flood performance, injector–producer balancing,
+          and scalable analytics (Python, dashboards, automation).
+        </p>
+
+        <div class="list">
+          <div class="item">
+            <b>What I’m good at</b>
+            <span class="muted">Turning field constraints into clear, optimized actions.</span>
+          </div>
+          <div class="item">
+            <b>What I build</b>
+            <span class="muted">Repeatable tools: QC → metrics → insight → decision.</span>
+          </div>
+          <div class="item">
+            <b>What I value</b>
+            <span class="muted">Clarity, speed, and defensible engineering.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div id="about" class="card section span6">
+        <h2>About</h2>
+        <p>
+          I’m Abhishek — a reservoir engineer with a PhD background and a strong bias for practical outcomes.
+          I like problems where engineering judgment meets data: performance surveillance, pattern-level optimization,
+          and uncertainty-aware decisions.
+        </p>
+        <div class="kpi">
+          <div class="k"><div class="n">CO₂</div><div class="l">EOR focus</div></div>
+          <div class="k"><div class="n">Python</div><div class="l">analytics + automation</div></div>
+          <div class="k"><div class="n">ML</div><div class="l">when it earns its keep</div></div>
+        </div>
+      </div>
+
+      <div id="work" class="card section span6">
+        <h2>Work</h2>
+        <p class="muted">
+          Replace these bullets with your best 3–5 outcomes (numbers win).
+        </p>
+        <div class="proj">
+          <div class="p">
+            <div class="top">
+              <div>
+                <b>Kinder Morgan — Reservoir Engineer</b>
+                <div class="muted">CO₂ Business Unit • Houston, TX</div>
+              </div>
+              <span class="tag">Current</span>
+            </div>
+            <ul class="muted">
+              <li>Pattern surveillance and injection/production balancing for CO₂ flood performance.</li>
+              <li>Built repeatable analysis workflows to standardize QC and decision metrics.</li>
+              <li>Supported pattern reconfiguration studies and project screening.</li>
+            </ul>
+          </div>
+
+          <div class="p">
+            <div class="top">
+              <div>
+                <b>PhD Research — Reservoir / Geo / Data</b>
+                <div class="muted">Texas A&amp;M • Hydraulic fracturing + uncertainty workflows</div>
+              </div>
+              <span class="tag">Research</span>
+            </div>
+            <ul class="muted">
+              <li>Uncertainty propagation across geomechanics / fracture modeling inputs.</li>
+              <li>ML-driven analysis pipelines for experimental and field datasets.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div id="projects" class="card section span12">
+        <h2>Projects</h2>
+        <p>Add 3–6 projects. Each should answer: what it does, why it matters, proof it works.</p>
+
+        <div class="proj">
+          <div class="p">
+            <div class="top">
+              <div>
+                <b>CO₂ Flood Pattern Analytics Toolkit</b>
+                <div class="muted">Python • Pandas • reproducible metrics</div>
+              </div>
+              <span class="tag">Field</span>
+            </div>
+            <div class="muted">
+              Standardized KPIs (rates/cums, injection efficiency, pattern balance) + automated reporting.
+              <span class="mono">Outcome:</span> faster, consistent decision reviews.
+            </div>
+          </div>
+
+          <div class="p">
+            <div class="top">
+              <div>
+                <b>Uncertainty Workflows for Fracture Modeling</b>
+                <div class="muted">Monte Carlo / LHS • scenario comparisons</div>
+              </div>
+              <span class="tag">Research</span>
+            </div>
+            <div class="muted">
+              Built an end-to-end approach to explore input uncertainty and its impact on match quality and predicted fracture geometry.
+            </div>
+          </div>
+
+          <div class="p">
+            <div class="top">
+              <div>
+                <b>ML Models for Recovery Factor Prediction</b>
+                <div class="muted">Keras/Scikit-learn • feature engineering</div>
+              </div>
+              <span class="tag">ML</span>
+            </div>
+            <div class="muted">
+              Trained and compared models for RF prediction, emphasized interpretability and validation over hype.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div id="publications" class="card section span6">
+        <h2>Publications & Recognition</h2>
+        <p class="muted">Put your strongest items here (best paper awards, key papers, conference talks).</p>
+        <div class="proj">
+          <div class="p">
+            <b>URTeC 2023 — Best Paper (Selected)</b>
+            <div class="muted">
+              “Rock and Fluid-Based Correlation to Describe Surfactant Molecular Structure's Impact on Spontaneous Imbibition Experiments’ Performance.”
+            </div>
+          </div>
+          <div class="p">
+            <b>Conference / Journal work</b>
+            <div class="muted">Add 2–5 bullets with links/DOIs when ready.</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="skills" class="card section span6">
+        <h2>Skills</h2>
+        <p class="muted">Keep it credible: tools + what you actually do with them.</p>
+        <div class="proj">
+          <div class="p">
+            <b>Reservoir Engineering</b>
+            <div class="muted">CO₂ EOR, waterflood surveillance, pattern design, screening, rate/cum diagnostics</div>
+          </div>
+          <div class="p">
+            <b>Data & Software</b>
+            <div class="muted">Python (Pandas/NumPy/Matplotlib), automation, dashboarding, Excel/VBA as needed</div>
+          </div>
+          <div class="p">
+            <b>ML (practical)</b>
+            <div class="muted">Model comparison, validation, uncertainty, feature engineering</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="contact" class="card section span12">
+        <h2>Contact</h2>
+        <p class="muted">Replace placeholders with your real info. This section is intentionally simple.</p>
+        <div class="proj">
+          <div class="p">
+            <b>Email</b>
+            <div class="muted"><span class="mono">your.name@email.com</span></div>
+          </div>
+          <div class="p">
+            <b>Links</b>
+            <div class="muted">
+              <a class="btn" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+              <a class="btn" href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
+              <a class="btn" href="#" onclick="alert('Add your resume PDF link here.'); return false;">Resume</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hr"></div>
+        <div class="footer">
+          <div>© <span id="y"></span> Abhishek Sarmah</div>
+          <div class="muted">Built with plain HTML/CSS (fast + simple)</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
